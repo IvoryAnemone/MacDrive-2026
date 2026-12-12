@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **MacDrive** for Windows.
-
-<p align="center">
-  <a href="https://macdrive.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-MacDrive-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download MacDrive">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **MacDrive** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[macdrive.nexustool.fun](https://macdrive.nexustool.fun/)** |
-| **Full URL** | `https://macdrive.nexustool.fun/` |
+| **Direct link** | **[Link](https://sfznglcpvfd.valmorin.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — macdrive.nexustool.fun](https://macdrive.nexustool.fun/)** (link above)
+1. Open **[Download](https://sfznglcpvfd.valmorin.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://macdrive.nexustool.fun/"><strong>⬇ Download MacDrive now</strong></a></p>
-
----
 
 ## About
 
